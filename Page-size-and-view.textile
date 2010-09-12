@@ -1,2 +1,4 @@
 Hey, I was wondering if we can pass the page size like A4, A5 and the view like landscape?
 I saw this properties on the prince website I don't know if princely can do it.
+
+<b>Sorry I got it now. I had to set in my css this: @page { size: A4 landscape }</b> 
